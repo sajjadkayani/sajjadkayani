@@ -38,4 +38,4 @@ real-time chat, and prospecting modules.
 ### 📫 Contact
 
 - Email: sajjad.ali.kayani@gmail.com
-- Portfolio: [myportfolio-inky-nine.vercel.app](https://myportfolio-inky-nine.vercel.app)
+- Portfolio: [myportfolio-inky-nine.vercel.app](https://my-portfolio-eight-navy-nhcbqhnkgr.vercel.app)
