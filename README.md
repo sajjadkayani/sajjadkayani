@@ -32,6 +32,7 @@ real-time chat, and prospecting modules.
 | Tamadres - Ecommerce | Turkish bookstore on Magento | [Visit](https://tamadres.com) |
 | MyDasma - Ecommerce | Albanian wedding platform | [Visit](https://mydasma.com) |
 | Zikra Infotech | US digital marketing agency | [Visit](https://zikrainfotech.com) |
+| kingsFord Sleep | Uk Furniture Store | [Visit](https://kingsFord.com) |
 
 ---
 
