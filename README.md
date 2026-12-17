@@ -1,8 +1,8 @@
 # Hi, I'm Sajjad Ali 👋
 
-### Senior Frontend Engineer | React.js | TipTap | GrapeJS | Yjs
+### Senior MERN STACK Engineer | React.js | TipTap | GrapeJS | Yjs
 
-I'm a Senior Frontend Engineer with 4 years of experience building complex, 
+I'm a Senior MERN STACK Engineer with 4 years of experience building complex, 
 production-grade SaaS platforms and international web applications.
 
 Currently core engineer at **Adabra** — building a full SaaS platform from 
